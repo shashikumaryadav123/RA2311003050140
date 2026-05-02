@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+raw-test.js
+test-log.js
+register.js
